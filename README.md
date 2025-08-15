@@ -20,7 +20,7 @@ git clone <repository-url>
 cd demo-order-selector
 
 # 依存関係をインストール
-uv add streamlit
+uv sync
 ```
 
 ### 2. アプリ起動
